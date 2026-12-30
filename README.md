@@ -1,4 +1,4 @@
-# SIMULATION-OF-PHASE-MODULATION-SIGNAL
+SIMULATION-OF-PHASE-MODULATION-SIGNAL
 Generation and detection of Phase Modulation (PM) using SCILAB. Demonstrates PM signal generation by varying the carrier frequency according to the message signal and recovering the original message signal using frequency demodulation. Includes simulation and waveform analysis.
 # AIM: 
 To write a program for Phase Modulation and Demodulation using SCILAB and to observe 
@@ -78,12 +78,16 @@ ylabel("Amplitude");
 ```
 # TABULATION
 
+<img width="1551" height="555" alt="image" src="https://github.com/user-attachments/assets/266fa228-ada8-47cf-a4c7-9b90731c6293" />
 
 # CALCULATION
+<img width="1021" height="1600" alt="image" src="https://github.com/user-attachments/assets/4cd47ae7-0986-4424-bc70-1c2f87c64ffc" />
+<img width="1124" height="1600" alt="image" src="https://github.com/user-attachments/assets/11a45499-22c0-4405-86af-7fe616ced664" />
 
 # MODEL GRAPH
-
+<img width="1600" height="1059" alt="image" src="https://github.com/user-attachments/assets/5be3f17b-3f9b-4785-a8d5-2185243209bf" />
 
 
 # RESULT
-Thus, the Phase Modulation (PM) using was successfully generated using Scilab.
+<img width="1599" height="773" alt="image" src="https://github.com/user-attachments/assets/4e657351-83e3-46a7-b9a6-356c288ee9cc" />
+
